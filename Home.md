@@ -1,0 +1,2 @@
+Welcome to the BiLoc wiki!
+[JSON example](https://www.google.ch/url?sa=t&rct=j&q=&esrc=s&source=web&cd=4&ved=0ahUKEwi6nca_tI7XAhUIvxQKHXtEBRUQFghBMAM&url=https%3A%2F%2Fapidirectory.iot.gsma.com%2Fapi%2Fbicycle-stations-france&usg=AOvVaw2cdwrQf0r45DKii9IfDHUj) 
